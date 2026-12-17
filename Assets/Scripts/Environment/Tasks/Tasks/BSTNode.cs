@@ -75,7 +75,7 @@ public class BST {
 
                 queue.Enqueue(node.leftChild);
             }
-            else if (node.rightChild != null) {
+            if (node.rightChild != null) {
 
                 queue.Enqueue(node.rightChild);
             }
